@@ -361,7 +361,6 @@ document.addEventListener('DOMContentLoaded', function () {
   const promoImages = [
     'images/minispa_promo.jpeg',
     'images/couples_promo.jpeg',
-    'images/glowspa_promo.jpeg',
     'images/facial_promo.jpeg',
   ];
 
