@@ -361,7 +361,6 @@ document.addEventListener('DOMContentLoaded', function () {
   const promoImages = [
     'images/minispa_promo.jpeg',
     'images/couples_promo.jpeg',
-    'images/facial_promo.jpeg',
   ];
 
   // Optional: start with a random one, then show the other after closing
