@@ -398,4 +398,3 @@ document.addEventListener('DOMContentLoaded', function () {
     if (e.target === promoPopup) handleClose();
   });
 });
-
